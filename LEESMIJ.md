@@ -1,0 +1,26 @@
+# Blood on the Clocktower – Deafmeeples (WorkAdventure-map)
+
+Gebaseerd op de WorkAdventure Map Starter Kit. De kaart is `botc.tmj`.
+
+## Online zetten (GitHub Pages)
+1. Push deze repo naar GitHub (branch `master`).
+2. De workflow "Build and deploy" bouwt de kaart en zet hem op de branch `gh-pages`.
+3. Zet in de repo onder Settings > Pages de bron op branch `gh-pages`, map `/ (root)`.
+4. De kaart staat dan op `https://<gebruikersnaam>.github.io/<repo>/botc.tmj`.
+   Plak die URL in WorkAdventure bij My Worlds > Choose your map > Custom.
+
+Let op: GitHub Pages werkt gratis alleen voor een publieke repo.
+
+## Lokaal testen
+`npm install` en daarna `npm run dev`, kies `botc.tmj`.
+
+## Ruimtes (laag `floorLayer`)
+| Gebied | Werking |
+|---|---|
+| townsquare | Videogesprek voor iedereen, 15 plekken in een kring |
+| storyteller | Eigen videogesprek voor de nacht, 1-op-1 |
+| grimoire | SPATIE opent clocktower.online |
+| fluisterhoek-1/2/3 | Eigen privé-videogesprek |
+| slaapzaal | Stille zone voor de nacht |
+| script-en-rollen | SPATIE opent de BotC-wiki |
+| entree | Startpositie |
