@@ -1941,7 +1941,7 @@
     3,
     3,
     0,
-    0,
+    3,
     0,
     0,
     0,
@@ -9232,7 +9232,7 @@
       0,
       0,
       0,
-      0,
+      323,
       0,
       0,
       0,
@@ -11691,6 +11691,11 @@
        "name": "zoom_margin",
        "type": "float",
        "value": 1.0
+      },
+      {
+       "name": "jitsiWidth",
+       "type": "int",
+       "value": 70
       }
      ]
     },
@@ -11719,6 +11724,11 @@
        "name": "zoom_margin",
        "type": "float",
        "value": 1.0
+      },
+      {
+       "name": "jitsiWidth",
+       "type": "int",
+       "value": 70
       }
      ]
     },
@@ -11747,6 +11757,11 @@
        "name": "zoom_margin",
        "type": "float",
        "value": 1.0
+      },
+      {
+       "name": "jitsiWidth",
+       "type": "int",
+       "value": 70
       }
      ]
     },
@@ -11775,6 +11790,11 @@
        "name": "zoom_margin",
        "type": "float",
        "value": 1.0
+      },
+      {
+       "name": "jitsiWidth",
+       "type": "int",
+       "value": 70
       }
      ]
     },
@@ -11803,6 +11823,11 @@
        "name": "zoom_margin",
        "type": "float",
        "value": 1.0
+      },
+      {
+       "name": "jitsiWidth",
+       "type": "int",
+       "value": 70
       }
      ]
     },
@@ -11893,6 +11918,42 @@
      "properties": [
       {
        "name": "start",
+       "type": "bool",
+       "value": true
+      }
+     ]
+    },
+    {
+     "id": 10,
+     "name": "dagnacht-knop",
+     "type": "area",
+     "x": 64,
+     "y": 416,
+     "width": 64,
+     "height": 32,
+     "rotation": 0,
+     "visible": true,
+     "properties": []
+    },
+    {
+     "id": 11,
+     "name": "fase",
+     "type": "variable",
+     "x": 0,
+     "y": 0,
+     "width": 0,
+     "height": 0,
+     "point": true,
+     "rotation": 0,
+     "visible": true,
+     "properties": [
+      {
+       "name": "default",
+       "type": "string",
+       "value": "dag"
+      },
+      {
+       "name": "persist",
        "type": "bool",
        "value": true
       }
@@ -13371,7 +13432,7 @@
   }
  ],
  "nextlayerid": 15,
- "nextobjectid": 10,
+ "nextobjectid": 12,
  "orientation": "orthogonal",
  "renderorder": "right-down",
  "tiledversion": "1.11.2",

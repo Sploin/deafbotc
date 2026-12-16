@@ -24,3 +24,10 @@ Let op: GitHub Pages werkt gratis alleen voor een publieke repo.
 | slaapzaal | Stille zone voor de nacht |
 | script-en-rollen | SPATIE opent de BotC-wiki |
 | entree | Startpositie |
+
+## Voor dove spelers
+- **Grote video**: alle videogesprekken nemen 70% van het scherm (`jitsiWidth`), zodat gebaren goed te zien zijn.
+- **Tekstborden**: bij het binnenlopen van een ruimte verschijnt onderin een korte uitleg.
+- **Dag/nacht**: de storyteller loopt naar de lessenaar linksboven in de storyteller-kamer en drukt op SPATIE.
+  Iedereen krijgt dan bovenin een duidelijke balk: donkerblauw voor NACHT (blijft staan), geel voor DAG.
+  De stand wordt bewaard in de variabele `fase` (laag `floorLayer`).
