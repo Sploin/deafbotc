@@ -11678,11 +11678,6 @@
      "visible": true,
      "properties": [
       {
-       "name": "jitsiRoom",
-       "type": "string",
-       "value": "BotC-TownSquare"
-      },
-      {
        "name": "focusable",
        "type": "bool",
        "value": true
@@ -11693,9 +11688,9 @@
        "value": 1.0
       },
       {
-       "name": "jitsiWidth",
-       "type": "int",
-       "value": 70
+       "name": "speakerMegaphone",
+       "type": "string",
+       "value": "BotC-TownSquare"
       }
      ]
     },
@@ -11711,11 +11706,6 @@
      "visible": true,
      "properties": [
       {
-       "name": "jitsiRoom",
-       "type": "string",
-       "value": "BotC-Storyteller"
-      },
-      {
        "name": "focusable",
        "type": "bool",
        "value": true
@@ -11726,9 +11716,9 @@
        "value": 1.0
       },
       {
-       "name": "jitsiWidth",
-       "type": "int",
-       "value": 70
+       "name": "speakerMegaphone",
+       "type": "string",
+       "value": "BotC-Storyteller"
       }
      ]
     },
@@ -11744,11 +11734,6 @@
      "visible": true,
      "properties": [
       {
-       "name": "jitsiRoom",
-       "type": "string",
-       "value": "BotC-Fluister1"
-      },
-      {
        "name": "focusable",
        "type": "bool",
        "value": true
@@ -11759,9 +11744,9 @@
        "value": 1.0
       },
       {
-       "name": "jitsiWidth",
-       "type": "int",
-       "value": 70
+       "name": "speakerMegaphone",
+       "type": "string",
+       "value": "BotC-Fluister1"
       }
      ]
     },
@@ -11777,11 +11762,6 @@
      "visible": true,
      "properties": [
       {
-       "name": "jitsiRoom",
-       "type": "string",
-       "value": "BotC-Fluister2"
-      },
-      {
        "name": "focusable",
        "type": "bool",
        "value": true
@@ -11792,9 +11772,9 @@
        "value": 1.0
       },
       {
-       "name": "jitsiWidth",
-       "type": "int",
-       "value": 70
+       "name": "speakerMegaphone",
+       "type": "string",
+       "value": "BotC-Fluister2"
       }
      ]
     },
@@ -11810,11 +11790,6 @@
      "visible": true,
      "properties": [
       {
-       "name": "jitsiRoom",
-       "type": "string",
-       "value": "BotC-Fluister3"
-      },
-      {
        "name": "focusable",
        "type": "bool",
        "value": true
@@ -11825,9 +11800,9 @@
        "value": 1.0
       },
       {
-       "name": "jitsiWidth",
-       "type": "int",
-       "value": 70
+       "name": "speakerMegaphone",
+       "type": "string",
+       "value": "BotC-Fluister3"
       }
      ]
     },

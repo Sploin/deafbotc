@@ -17,16 +17,16 @@ Let op: GitHub Pages werkt gratis alleen voor een publieke repo.
 ## Ruimtes (laag `floorLayer`)
 | Gebied | Werking |
 |---|---|
-| townsquare | Videogesprek voor iedereen, 15 plekken in een kring |
-| storyteller | Eigen videogesprek voor de nacht, 1-op-1 |
+| townsquare | WA-videoruimte voor iedereen, 15 plekken in een kring |
+| storyteller | Eigen WA-videoruimte voor de nacht, 1-op-1 |
 | grimoire | SPATIE opent clocktower.online |
-| fluisterhoek-1/2/3 | Eigen privé-videogesprek |
+| fluisterhoek-1/2/3 | Eigen privé WA-videoruimte |
 | slaapzaal | Stille zone voor de nacht |
 | script-en-rollen | SPATIE opent de BotC-wiki |
 | entree | Startpositie |
 
 ## Voor dove spelers
-- **Grote video**: alle videogesprekken nemen 70% van het scherm (`jitsiWidth`), zodat gebaren goed te zien zijn.
+- **Eigen camera van WorkAdventure**: geen Jitsi. Plein, storyteller-kamer en fluisterhoeken gebruiken `speakerMegaphone` (een eigen WorkAdventure-videoruimte per gebied).
 - **Tekstborden**: bij het binnenlopen van een ruimte verschijnt onderin een korte uitleg.
 - **Dag/nacht**: de storyteller loopt naar de lessenaar linksboven in de storyteller-kamer en drukt op SPATIE.
   Iedereen krijgt dan bovenin een duidelijke balk: donkerblauw voor NACHT (blijft staan), geel voor DAG.
